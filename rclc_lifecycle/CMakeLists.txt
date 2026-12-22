@@ -16,6 +16,8 @@ find_package(std_msgs REQUIRED)
 find_package(lifecycle_msgs REQUIRED)
 find_package(rcl_lifecycle REQUIRED)
 find_package(rclc REQUIRED)
+find_package(rcutils REQUIRED)
+find_package(rosidl_runtime_c REQUIRED)
 
 
 if("${rcl_lifecycle_VERSION}" VERSION_LESS "1.0.0")
@@ -46,6 +48,7 @@ target_link_libraries(${PROJECT_NAME}
   rclc::rclc
   rcutils::rcutils
   rcl_lifecycle::rcl_lifecycle
+  rosidl_runtime_c::rosidl_runtime_c
   ${std_msgs_TARGETS}
   ${lifecycle_msgs_TARGETS}
 )
@@ -110,4 +113,5 @@ ament_export_dependencies(rcl)
 ament_export_dependencies(rcl_lifecycle)
 ament_export_dependencies(rcutils)
 ament_export_dependencies(rosidl_generator_c)
+ament_export_dependencies(rosidl_runtime_c)
 ament_package()

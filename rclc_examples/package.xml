@@ -27,7 +27,10 @@
   <exec_depend>lifecycle_msgs</exec_depend>
   <exec_depend>example_interfaces</exec_depend>
 
+  <depend>rcl_action</depend>
+  <depend>rcl_lifecycle</depend>
   <depend>rclc_parameter</depend>
+  <depend>rcutils</depend>
 
   <export>
     <build_type>ament_cmake</build_type>
