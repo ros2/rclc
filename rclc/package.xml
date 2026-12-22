@@ -23,8 +23,11 @@
   <build_depend>rmw</build_depend>
 
   <exec_depend>rcl</exec_depend>
+  <exec_depend>rcl_action</exec_depend>
   <exec_depend>rcutils</exec_depend>
   <exec_depend>rosidl_generator_c</exec_depend>
+
+  <depend>rosidl_runtime_c</depend>
 
   <build_export_depend>rcl_action</build_export_depend>
   <build_export_depend>rmw</build_export_depend>
